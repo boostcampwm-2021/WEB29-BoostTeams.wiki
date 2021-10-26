@@ -1,6 +1,6 @@
 ## BoostTeams
 - [📙개요](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki)
-- [👨‍👨‍👧‍👦팀원 소개]()
+- [👨‍👨‍👧‍👦팀원 소개](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Members)
 
 ## CONTENTS
 - [⚾그라운드룰](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/그라운드룰)
