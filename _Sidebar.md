@@ -7,5 +7,5 @@
 - [📌컨벤션](https://github.com/boostcampwm-2021/WEB29-/wiki/컨벤션)
 
 ## 회의록
+
 > week1
-day1
