@@ -7,3 +7,9 @@
 - [📌컨벤션](https://github.com/boostcampwm-2021/WEB29-/wiki/컨벤션)
 
 ## 회의록
+<details>
+  <summary>1주차</summary>
+  <ul>
+  <li><a href="">Day2</a></li>
+  </ul>
+</details>
