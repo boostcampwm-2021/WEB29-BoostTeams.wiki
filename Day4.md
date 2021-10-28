@@ -3,7 +3,7 @@
 - [멘토님 질문] 백로그에서 별의 의미?
   - 선호도 + 중요도
 - [우리도 노션쓰자](https://chiseled-macaroni-b17.notion.site/BoostTeams-92d82889146f4fd1b71cbcefee5303fc)
-- DB 서버를 분리하자
+- [DB 서버를 분리하자](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
 - 일정 반복 횟수
   - 반복 횟수만큼 record 생성 
   - 같이 생성된 record는 repeat_id로 그룹을 짓자(한 번에 삭제하기 위함)
