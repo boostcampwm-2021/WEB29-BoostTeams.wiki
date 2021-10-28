@@ -1,3 +1,3 @@
-- [크게보기](https://user-images.githubusercontent.com/47925079/139233608-c2279e9c-220a-47c2-92db-4b60966de3b8.png)
-- 아직 미완..!
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/47925079/139233608-c2279e9c-220a-47c2-92db-4b60966de3b8.png)
+- [크게보기](https://user-images.githubusercontent.com/47925079/139240675-a4d12521-7593-4f82-979f-35a40027f96e.png)
+- 21.10.29 DB ver_1.0.0    
+![image](https://user-images.githubusercontent.com/47925079/139240675-a4d12521-7593-4f82-979f-35a40027f96e.png)
