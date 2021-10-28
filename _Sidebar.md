@@ -5,6 +5,7 @@
 - [📍 네이밍 컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/네이밍-컨벤션)
 
 ## CONTENTS
+- [📃 팀 노션](https://chiseled-macaroni-b17.notion.site/BoostTeams-92d82889146f4fd1b71cbcefee5303fc)
 - [🎨 피그마](https://www.figma.com/file/ARSNGmB4baVv48Os7TrELl/Teams?node-id=0%3A1)
 - [✏️ 백로그](https://docs.google.com/spreadsheets/u/1/d/1xsavcgsEpVtQNjWshUdCxH5Vqc1FIca0p2LQfSkZy4g/edit)
 - [🗄 DB 스키마](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/DB-스키마)
