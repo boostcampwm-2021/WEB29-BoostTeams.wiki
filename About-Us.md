@@ -1,4 +1,4 @@
-## About Us 👷‍♂️👷‍♀️
+## 소개할게요! 🙋‍♂️🙋‍♀️
 
 <div align="center">
 
