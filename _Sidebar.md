@@ -5,7 +5,7 @@
 - [📍 네이밍 컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/네이밍-컨벤션)
 
 ## CONTENTS
-- [🗄 DB 스키마](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/)
+- [🗄 DB 스키마](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/DB-스키마)
 
 ## 회의록
 <details>
