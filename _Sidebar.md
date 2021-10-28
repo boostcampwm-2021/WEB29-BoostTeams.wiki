@@ -1,10 +1,11 @@
 ## BoostTeams
-- [📙개요](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki)
+- [📙 개요](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki)
+- [⚾ 그라운드룰](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/그라운드룰)
+- [📌 Git 컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Git-컨벤션)
+- [📍 네이밍 컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/네이밍-컨벤션)
 
 ## CONTENTS
-- [⚾그라운드룰](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/그라운드룰)
-- [📌Git 컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Git-컨벤션)
-- [🚩네이밍 컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/네이밍-컨벤션)
+- [🗄 DB 스키마](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/)
 
 ## 회의록
 <details>
