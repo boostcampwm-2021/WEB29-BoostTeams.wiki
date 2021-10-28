@@ -19,3 +19,5 @@
 - [x] NCloud 세팅
 - [x] ERD, DB Schema 작성
 - [x] Figma
+
+![화면 캡처 2021-10-28 191336](https://user-images.githubusercontent.com/70019911/139236252-c688719b-e80e-4f8e-be38-ccb8ee54c5d8.png)
