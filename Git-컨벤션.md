@@ -58,28 +58,3 @@
 
 # 꼬릿말(footer)을 아랫줄에 작성 (관련된 이슈 번호 등 추가)
 ```
-
-## 네이밍 컨벤션
-
-### 파일 네이밍
-
-- assets : kebab-case
-- css(scss) : kebab-case
-- component : PascalCase
-- util : camelCase
-
-### 컴포넌트 네이밍
-
-PascalCase
-
-### 변수 네이밍
-
-camelCase
-
-### 클래스(css) 네이밍
-
-[BEM](https://velog.io/@2seunghye/CSS-naming-methodologyBEM)
-
-### 상수 네이밍
-
-SNAKE_CASE
