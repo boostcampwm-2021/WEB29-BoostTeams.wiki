@@ -3,8 +3,8 @@
 
 ## CONTENTS
 - [⚾그라운드룰](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/그라운드룰)
-- [📌Git컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Git 컨벤션)
-- [🚩네이밍컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/네이밍 컨벤션)
+- [📌Git컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Git-컨벤션)
+- [🚩네이밍컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/네이밍-컨벤션)
 
 ## 회의록
 <details>
