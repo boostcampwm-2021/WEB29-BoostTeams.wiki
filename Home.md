@@ -1,6 +1,4 @@
 # BoostTeams
-
-## 소개
 ⭐Microsoft Teams를 모방한 팀 커뮤니케이션 플랫폼⭐
 
 ## 주요 기능
