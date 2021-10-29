@@ -22,3 +22,6 @@
 <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day5">Day5</a></li>
   </ul>
 </details>
+
+## 회고록
+<a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Week-1---%ED%9A%8C%EA%B3%A0%EB%A1%9D">1주차</a>
