@@ -3,6 +3,7 @@
 - [⚾ 그라운드룰](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/그라운드룰)
 - [📌 Git 컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Git-컨벤션)
 - [📍 네이밍 컨벤션](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/네이밍-컨벤션)
+- [About Us](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%E2%80%8D%F0%9F%91%A6-About-Us)
 
 ## CONTENTS
 - [📃 팀 노션](https://chiseled-macaroni-b17.notion.site/BoostTeams-92d82889146f4fd1b71cbcefee5303fc)
