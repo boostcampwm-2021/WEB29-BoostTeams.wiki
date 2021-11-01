@@ -11,6 +11,9 @@
 - [✏️ 백로그](https://docs.google.com/spreadsheets/u/1/d/1xsavcgsEpVtQNjWshUdCxH5Vqc1FIca0p2LQfSkZy4g/edit)
 - [🗄 DB 스키마](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/DB-스키마)
 
+## 스프린트 계획
+- <a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/">Sprint-1</a>
+
 ## 회의록
 <details>
   <summary>1주차</summary>
@@ -20,6 +23,14 @@
 <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day3">Day3</a></li>
 <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day4">Day4</a></li>
 <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day5">Day5</a></li>
+  </ul>
+<summary>2주차</summary>
+  <ul>
+  <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/">Day6</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/">Day7</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/">Day8</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/">Day9</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/">Day10</a></li>
   </ul>
 </details>
 
