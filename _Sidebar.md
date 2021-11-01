@@ -24,7 +24,9 @@
 <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day4">Day4</a></li>
 <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day5">Day5</a></li>
   </ul>
-<summary>2주차</summary>
+</details>
+<details>
+  <summary>2주차</summary>
   <ul>
   <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/">Day6</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/">Day7</a></li>
