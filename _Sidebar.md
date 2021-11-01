@@ -12,7 +12,7 @@
 - [🗄 DB 스키마](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/DB-스키마)
 
 ## 스프린트 계획
-- <a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/">Sprint-1</a>
+- <a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Sprint-1-계획">Sprint-1</a>
 
 ## 회의록
 <details>
