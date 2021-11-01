@@ -17,13 +17,15 @@
 - atomic까지는 필요 없음
 - components(view) < templates(view) < pages(logic)
 - 테스트 코드를 생각해서 컴포넌트를 폴더로 정리
-  - Login/
-    - index.ts
-    - LoginBtn/
-        - LoginBtn.tsx
-        - LoginBtn.stories.tsx
-        - LoginBtn.test.tsx
-        - style.ts
+```
+Login/
+┣ index.ts
+┗ LoginBtn/
+  ┣ LoginBtn.tsx
+  ┣ LoginBtn.stories.tsx
+  ┣ LoginBtn.test.tsx
+  ┗ style.ts
+```
 
 ## API 명세서
 
