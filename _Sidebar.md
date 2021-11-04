@@ -10,6 +10,7 @@
 - [🎨 피그마](https://www.figma.com/file/ARSNGmB4baVv48Os7TrELl/Teams?node-id=0%3A1)
 - [✏️ 백로그](https://docs.google.com/spreadsheets/u/1/d/1xsavcgsEpVtQNjWshUdCxH5Vqc1FIca0p2LQfSkZy4g/edit)
 - [🗄 DB 스키마](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/DB-스키마)
+- [🔒 보안 Flow](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/%EB%B3%B4%EC%95%88-Flow)
 
 ## 스프린트 계획
 - <a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Sprint-1-계획">Sprint-1</a>
