@@ -41,7 +41,7 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day11">Day11</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day-12">Day12</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day-13">Day13</a></li>
-  <li><a href="">Day14</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day-14">Day14</a></li>
   </ul>
 </details>
 
