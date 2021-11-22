@@ -57,7 +57,7 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day22">Day22</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day23">Day23</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day24">Day24</a></li>
-  </ul
+  </ul>
 </details>
 
 ## 피어세션
