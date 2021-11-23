@@ -4,18 +4,6 @@
 명재: 머리가 너무 김
 수용: 공모전!!!!!
 
-## To Do List
-
-1. 기존 JWT -> Refresh JWT 도입
-2. socket 통신 성능 개선
-3. RESTful status code, url
-4. BE REST API CRUD 리펙토링
-5. 공통 Type 분리
-6. naming convention 통일(camel, snake 혼용 X)
-7. 팀 목록 요청 API를 Custome hook으로 만들기
-
-- - -
-
 ## 안건
 
 ### 일단 채팅방 목록 관련된건 refresh event로 client가 채팅방 정보를 다시 가져오게 하였는데, 소켓이 sql의 채팅방 정보도 가져와야할지 고민입니다~!
