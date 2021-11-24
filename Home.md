@@ -1,5 +1,5 @@
 # BoostTeams
-⭐Microsoft Teams를 모방한 팀 커뮤니케이션 플랫폼⭐
+⭐ Microsoft Teams의 경쟁 플랫폼 ⭐
 
 ## 주요 기능
 - 팀 보드 (포스트잇)
