@@ -45,9 +45,32 @@
     - RESTful status code 갈아엎기 (채팅 빼고)
 [github api](https://docs.github.com/en/rest/reference)
 
+- 채팅 우선순위
+    1. 메시지 redis 연결
+    2. 최근 메시지 띄우기
+    3. 채팅방 목록 최근순 정렬
+    4. 무한스크롤..
+    5. ~~채팅방 입장, 나가기 메시지 띄우기~~
+    6. ~~유저온라인표시~~
+
+- 팀 보드
+    - 동시 이동 막기
+    - 동시 수정?
+
 ## 미래에 할 일
+- nav바 팀 목록 
+- 팀 선택 page에서 팀 목록이 초대 목록을 가림
+- canvas stage, layer 컴포넌트 높이 조정 (스크롤 생김)
+- 이미 member인 유저는 초대 불가능하게 하기 
 
 ### DB 업데이트
 
 - postit, message, reaction 테이블 삭제
 - team_user 테이블 `user_id` `team_id` NotNull
+
+### 수요일까지
+- 팀 노션 완성
+
+### 목요일까지
+- 서비스 구성도 준비
+- 기술공유 발표 준비
