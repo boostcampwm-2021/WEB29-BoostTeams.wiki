@@ -59,6 +59,15 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/Day24">Day24</a></li>
   </ul>
 </details>
+<details>
+  <summary>6주차</summary>
+  <ul>
+  <li><a href="">Day26</a></li>
+  <li><a href="">Day27</a></li>
+  <li><a href="">Day28</a></li>
+  <li><a href="">Day29</a></li>
+  </ul>
+</details>
 
 ## 피어세션
 - <a href="https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">2주차</a>
