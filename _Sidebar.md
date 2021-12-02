@@ -12,6 +12,7 @@
 - [🗄 DB 스키마](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/DB-스키마)
 - [🔒 보안 Flow](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/%EB%B3%B4%EC%95%88-Flow)
 - [📝 소켓 명세서](https://github.com/boostcampwm-2021/WEB29-BoostTeams/wiki/소켓-명세서)
+- [📑 API 명세서](https://www.boostteams.kro.kr/api-docs)
 ## 회의록
 <details>
   <summary>1주차</summary>
